@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzan | Math & AI Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Fauzan<span>.Dev</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#gallery">Portfolio</a></li>
+            <li><a href="https://wa.me/6285811211505" class="btn-nav">Hire Me</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" id="home">
+        
+        <div class="profile-section">
+            <div class="img-box">
+                <img src="{{ url_for('static', filename='me.jpg') }}" alt="Profile" class="profile-pic">
+                <div class="status-indicator"></div>
+            </div>
+            <h1>{{ nama }} <span class="verified"><i class="fas fa-check-circle"></i></span></h1>
+            
+            <h2 class="typing-container">I am a <span class="txt-type" data-wait="2000" data-words='["Math Expert", "AI Researcher", "Python Developer", "GDGoC Member"]'></span></h2>
+
+            <div class="quote-box fade-in">
+                <p class="quote-text">"{{ quote_text }}"</p>
+                <p class="quote-author">- {{ quote_author }}</p>
+            </div>
+            
+            <p class="campus"><i class="fas fa-map-marker-alt"></i> {{ kampus }}</p>
+
+            <div class="social-icons">
+                <a href="https://www.instagram.com/frikhiii?igsh=aW44NjQyeWZ0bWQ5" target="_blank" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/Farikhi562" target="_blank" class="social-btn github"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/fauzanalfarikhi" target="_blank" class="social-btn linkedin"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/6285811211505" target="_blank" class="social-btn whatsapp-icon"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div id="about" class="glass-panel fade-in js-tilt" data-tilt>
+            <h3>🚀 About Me</h3>
+            <div class="about-content">
+                <p>Halo! Saya Fauzan, mahasiswa <strong>Teknik Informatika</strong> yang memiliki obsesi pada irisan antara <strong>Matematika Murni</strong> dan <strong>Kecerdasan Buatan (AI)</strong>.</p>
+                <p>Perjalanan saya dimulai dari kompetisi Fisika & Matematika SMA (4 Medali Nasional). Kini, saya mentransformasikan rumus kalkulus menjadi algoritma Python yang cerdas.</p>
+            </div>
+        </div>
+
+        <div class="card-container fade-in">
+            <div class="card stat-card js-tilt" data-tilt>
+                <h3>📊 Career Stats</h3>
+                <div class="stat-row"><span>Level:</span> <strong>{{ level }}</strong></div>
+                <div class="stat-row"><span>Income Potential:</span> <strong class="money">{{ gaji }}</strong></div>
+                <div class="stat-row"><span>Status:</span> <span class="badge">{{ status }}</span></div>
+            </div>
+        </div>
+
+        <div id="skills" class="section-title fade-in"><h2>⚡ Neural Capabilities</h2></div>
+        <div class="card-container fade-in">
+            <div class="card full-width-card js-tilt" data-tilt>
+                <div class="skill-grid">
+                    <div class="skill-box"><div class="skill-head"><span>Python (NumPy/Pandas)</span><span>95%</span></div><div class="progress-bar"><div class="fill python"></div></div></div>
+                    <div class="skill-box"><div class="skill-head"><span>Calculus & Linear Algebra</span><span>98%</span></div><div class="progress-bar"><div class="fill math"></div></div></div>
+                    <div class="skill-box"><div class="skill-head"><span>Physics Modeling</span><span>90%</span></div><div class="progress-bar"><div class="fill fisika"></div></div></div>
+                    <div class="skill-box"><div class="skill-head"><span>Statistics & Probability</span><span>85%</span></div><div class="progress-bar"><div class="fill stats"></div></div></div>
+                    <div class="skill-box"><div class="skill-head"><span>Excel Data Analysis</span><span>92%</span></div><div class="progress-bar"><div class="fill excel"></div></div></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="gallery" class="section-title fade-in"><h2>🏆 Hall of Fame</h2></div>
+        <div class="card-container fade-in">
+            <div class="card xp-card photo-card js-tilt" data-tilt>
+                <div class="xp-header">
+                    <div class="xp-icon">🥇</div>
+                    <div><h3>National Winner</h3><p class="xp-role">Physics & Language</p></div>
+                </div>
+                <div class="certificate-grid">
+                    <div class="cert-item"><img src="{{ url_for('static', filename='sertif1.jpg') }}"></div>
+                    <div class="cert-item"><img src="{{ url_for('static', filename='sertif2.jpg') }}"></div>
+                    <div class="cert-item"><img src="{{ url_for('static', filename='sertif3.jpg') }}"></div>
+                    <div class="cert-item"><img src="{{ url_for('static', filename='sertif4.jpg') }}"></div>
+                </div>
+                <p class="xp-desc">Koleksi medali Emas, Perak, dan Perunggu tingkat Nasional.</p>
+            </div>
+            <div class="card xp-card js-tilt" data-tilt>
+                <div class="xp-header">
+                    <div class="xp-icon">💻</div>
+                    <div><h3>GDGoC Gunadarma</h3><p class="xp-role">Core Member</p></div>
+                </div>
+                <p class="xp-desc">Contributing to Google's developer community ecosystem on campus.</p>
+                <span class="xp-year">2024 - Present</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="chat-widget">
+        <div class="chat-header" onclick="toggleChat()">
+            <span>🤖 Fauzan AI Assistant</span>
+            <i class="fas fa-chevron-up" id="chat-icon"></i>
+        </div>
+        <div class="chat-body" id="chat-body">
+            <div class="msg bot">System Online. Ask me to calculate math or about Fauzan!</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="user-msg" placeholder="Type here...">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <footer><p>Made with ❤️ by Fauzan using <strong>Python Flask</strong></p></footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+
+    <script>
+        // INISIALISASI EFEK TILT 3D
+        VanillaTilt.init(document.querySelectorAll(".js-tilt"), {
+            max: 15, // Miring maksimal 15 derajat
+            speed: 400, // Kecepatan efek
+            glare: true, // Efek kilatan cahaya
+            "max-glare": 0.5,
+        });
+
+        // TYPEWRITER
+        class TypeWriter {
+            constructor(txtElement, words, wait = 3000) {
+                this.txtElement = txtElement;
+                this.words = words;
+                this.txt = '';
+                this.wordIndex = 0;
+                this.wait = parseInt(wait, 10);
+                this.type();
+                this.isDeleting = false;
+            }
+            type() {
+                const current = this.wordIndex % this.words.length;
+                const fullTxt = this.words[current];
+                if(this.isDeleting) { this.txt = fullTxt.substring(0, this.txt.length - 1); } 
+                else { this.txt = fullTxt.substring(0, this.txt.length + 1); }
+                this.txtElement.innerHTML = `<span class="txt">${this.txt}</span>`;
+                let typeSpeed = 100;
+                if(this.isDeleting) { typeSpeed /= 2; }
+                if(!this.isDeleting && this.txt === fullTxt) { typeSpeed = this.wait; this.isDeleting = true; } 
+                else if(this.isDeleting && this.txt === '') { this.isDeleting = false; this.wordIndex++; typeSpeed = 500; }
+                setTimeout(() => this.type(), typeSpeed);
+            }
+        }
+        document.addEventListener('DOMContentLoaded', init);
+        function init() {
+            const txtElement = document.querySelector('.txt-type');
+            const words = JSON.parse(txtElement.getAttribute('data-words'));
+            const wait = txtElement.getAttribute('data-wait');
+            new TypeWriter(txtElement, words, wait);
+        }
+
+        // CHATBOT
+        function toggleChat() {
+            const body = document.getElementById('chat-body');
+            const input = document.querySelector('.chat-input');
+            const icon = document.getElementById('chat-icon');
+            if (body.style.display === 'none' || body.style.display === '') {
+                body.style.display = 'block';
+                input.style.display = 'flex';
+                icon.classList.replace('fa-chevron-up', 'fa-chevron-down');
+            } else {
+                body.style.display = 'none';
+                input.style.display = 'none';
+                icon.classList.replace('fa-chevron-down', 'fa-chevron-up');
+            }
+        }
+        function sendMessage() {
+            const msgInput = document.getElementById('user-msg');
+            const msg = msgInput.value;
+            if (!msg) return;
+            const chatBody = document.getElementById('chat-body');
+            chatBody.innerHTML += `<div class="msg user">${msg}</div>`;
+            msgInput.value = '';
+            chatBody.scrollTop = chatBody.scrollHeight;
+            $.ajax({
+                type: "POST", url: "/ask_ai", data: { msg: msg },
+                success: function(response) {
+                    chatBody.innerHTML += `<div class="msg bot">${response.reply}</div>`;
+                    chatBody.scrollTop = chatBody.scrollHeight;
+                }
+            });
+        }
+        document.getElementById("user-msg").addEventListener("keypress", function(e) { if (e.key === "Enter") sendMessage(); });
+    </script>
+</body>
+</html>
